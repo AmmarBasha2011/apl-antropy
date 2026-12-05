@@ -1,0 +1,20 @@
+{
+  "name": "antropy",
+  "package": "antropy",
+  "version": "1.0.0",
+  "title": "مكتبة antropy — مكتبة antropy للغة APL للغة APL",
+  "description": "مكتبة antropy للغة APL. كلمات عربية للغة APL تلف حزمة antropy.",
+  "entry": "antropy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "antropy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "antropy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-antropy"
+}
